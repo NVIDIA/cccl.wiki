@@ -6,5 +6,4 @@
 
 # CCCL Strategic Processes
 - [Issue Types](https://github.com/NVIDIA/cccl/wiki/Issue-Types)
-- Project Setup
-- Roadmapping/Release Planning
+- [Roadmapping/Release Planning](https://github.com/NVIDIA/cccl/wiki/Roadmapping-Release-Planning)
