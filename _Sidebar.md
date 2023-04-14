@@ -2,7 +2,7 @@
 - [Code Review](https://github.com/NVIDIA/cccl/wiki/Code-Review)
 - [Issue and PR Hygiene](https://github.com/NVIDIA/cccl/wiki/Issue-and-PR-Hygiene)
 - [Project Usage](https://github.com/NVIDIA/cccl/wiki/Project-Usage)
-- Triage Process
+- [Triage Process](https://github.com/NVIDIA/cccl/wiki/Triage)
 
 # CCCL Strategic Processes
 - Issue Types
