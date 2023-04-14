@@ -5,6 +5,6 @@
 - [Triage Process](https://github.com/NVIDIA/cccl/wiki/Triage)
 
 # CCCL Strategic Processes
-- Issue Types
+- [Issue Types](https://github.com/NVIDIA/cccl/wiki/Issue-Types)
 - Project Setup
 - Roadmapping/Release Planning
