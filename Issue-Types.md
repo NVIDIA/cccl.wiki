@@ -9,9 +9,9 @@ While GitHub only has 1 issue type, we apply our own layers on top of the base i
 This document covers the functional issue types, as well as the hierarchy we are imposing ontop of GitHub issues.
 
 # 3. Related Processes
-- Project Usage
-- Triage
-- Roadmapping and Planning
+- [Project Usage](https://github.com/NVIDIA/cccl/wiki/Project-Usage)
+- [Triage](https://github.com/NVIDIA/cccl/wiki/Triage)
+- [Roadmapping and Planning](https://github.com/NVIDIA/cccl/wiki/Roadmapping-Release-Planning)
 
 # 4. Process/Main Body
 ## Functional Issue Types
