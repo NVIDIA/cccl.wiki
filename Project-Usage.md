@@ -5,9 +5,8 @@ This document serves as the template for all other processes, while the content 
 This document covers how to use a project, written for multiple perspectives. It does not cover how to configure a project.
 
 # 3. Related Processes
-- Project Setup
-- Issue Types
-- Issue and PR Hygiene
+- [Issue Types](https://github.com/NVIDIA/cccl/wiki/Issue-Types)
+- [Issue and PR Hygiene](https://github.com/NVIDIA/cccl/wiki/Issue-and-PR-Hygiene)
 
 # 4. Process/Main Body
 ## I am an engineer and I want to…
