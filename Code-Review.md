@@ -8,8 +8,8 @@ This document covers
 - Review Sessions
 
 # 3. Related Processes
-- Meeting Plans
-- Issue and PR Hygiene
+- [Issue and PR Hygiene](https://github.com/NVIDIA/cccl/wiki/Issue-and-PR-Hygiene)
+
 # 4. Review Process
 Reviews are both one of the most important parts of our code process, and often one of the biggest chokepoints for development. 
 
