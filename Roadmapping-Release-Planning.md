@@ -7,10 +7,10 @@ This document describes how roadmapping (release planning) and prioritization sh
 By the end of this document, the reader should understand how to plan a release in the GitHub Project. This process can also be followed on a smaller scale, like in sprint planning, for example.
 
 # 3. Related Processes
-- Triage Process
-- Project Usage
-- Issue Types
-- Issue and PR Hygiene
+- [Triage Process](https://github.com/NVIDIA/cccl/wiki/Triage)
+- [Project Usage](https://github.com/NVIDIA/cccl/wiki/Project-Usage)
+- [Issue Types](https://github.com/NVIDIA/cccl/wiki/Issue-Types)
+- [Issue and PR Hygiene](https://github.com/NVIDIA/cccl/wiki/Issue-and-PR-Hygiene)
 
 # 4. The Roadmapping Process
 To begin, we need all issues into our GitHub Project and to have been triaged following our process. Performing the triage helps create a clean backlog of features, bugs, and documentation.
