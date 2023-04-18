@@ -5,9 +5,9 @@ Issues, and PRs go through many changes throughout their lifespan - we need a se
 This document covers setting/maintaining project fields, labels, and PR<->Issue Linkages.
 
 # 3. Related Processes
-- Issue Types
-- Project Setup
-- Triage
+- [Issue Types](https://github.com/NVIDIA/cccl/wiki/Issue-Types)
+- [Triage](https://github.com/NVIDIA/cccl/wiki/Triage)
+
 # 4. Process/Main Body
 ## Project Fields
 Not all fields must be filled out for an issue. the CCCL Project has the following fields:
