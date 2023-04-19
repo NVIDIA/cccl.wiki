@@ -21,10 +21,10 @@ These processes exist to help the team:
 
 # Usage
 For most contributors, the key pieces are:
-- Triage process
+- [Triage process](https://github.com/NVIDIA/cccl/wiki/Triage)
 - Sprint process
-- Project usage
-- Issue/PR hygiene
+- [Project usage](https://github.com/NVIDIA/cccl/wiki/Project-Usage)
+- [Issue/PR hygiene](https://github.com/NVIDIA/cccl/wiki/Issue-and-PR-Hygiene)
 
 These will guide you in triaging issues, defining your goals for the sprint, maintaining the project to reflect your work, and keeping issues and PRs up to CCCL's standards.
 
@@ -32,4 +32,4 @@ These will guide you in triaging issues, defining your goals for the sprint, mai
 # Contact
 For questions, suggestions, or concerns, please feel free to reach out to us through GitHub discussions or file an issue!
 
-Thank you for your interest in CCCL! We look forward to working together to build a robust, high-quality library that benefits the community.
+Thank you for your interest in CCCL! We look forward to working together to make CUDA C++ delightful.
