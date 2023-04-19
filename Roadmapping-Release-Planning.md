@@ -1,7 +1,10 @@
 # 1. Overview
-There's too much work to get done in any given release, year, whatever timeframe you to define. We need ways to understand our work, contextualize it in the scheme of the library's needs and NVIDIA's needs, and then prioritize the work to be done.
+There's too much work to get done in any given release, year, whatever timeframe you to define. We need ways to understand our work, contextualize it in the scheme of the library's, users', developers', and NVIDIAs' needs, and then prioritize the work to be done.
 
 # 2. Scope
+
+**Intended Audience:** Project Leads, Developers
+
 This document describes how roadmapping (release planning) and prioritization should be done. This is a higher level document, see the Triage Process for specifics on adding a new issue to an existing and planned release.
 
 By the end of this document, the reader should understand how to plan a release in the GitHub Project. This process can also be followed on a smaller scale, like in sprint planning, for example.
@@ -13,7 +16,7 @@ By the end of this document, the reader should understand how to plan a release 
 - [Issue and PR Hygiene](https://github.com/NVIDIA/cccl/wiki/Issue-and-PR-Hygiene)
 
 # 4. The Roadmapping Process
-To begin, we need all issues into our GitHub Project and to have been triaged following our process. Performing the triage helps create a clean backlog of features, bugs, and documentation.
+To begin, we need all issues added to our GitHub Project following our triage process. Performing the triage helps create a clean backlog of features, bugs, and documentation requests.
 
 A perfectly planned release will have every issue within completed by code freeze - this will essentially never happen. The goal is to minimize the number of open issues at the end of the release so we do not have to continually bump issues from one release to the next. Improper planning gives the appearance to the community (and internally) that we do not have a strong handle the work we are doing.
 
