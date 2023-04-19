@@ -22,7 +22,7 @@ These processes exist to help the team:
 # Usage
 For most contributors, the key pieces are:
 - [Triage process](https://github.com/NVIDIA/cccl/wiki/Triage)
-- Sprint process
+- [Sprint process](https://github.com/NVIDIA/cccl/wiki/Sprint-Planning)
 - [Project usage](https://github.com/NVIDIA/cccl/wiki/Project-Usage)
 - [Issue/PR hygiene](https://github.com/NVIDIA/cccl/wiki/Issue-and-PR-Hygiene)
 
