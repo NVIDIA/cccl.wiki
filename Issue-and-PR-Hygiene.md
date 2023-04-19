@@ -2,6 +2,9 @@
 Issues, and PRs go through many changes throughout their lifespan - we need a set of guidelines to make sure they are filled out correctly, and maintained appropriately throughout their lifespan.
 
 # 2. Scope
+**Intended Audience:** Developers, Project Leads
+
+
 This document covers setting/maintaining project fields, labels, and PR<->Issue Linkages.
 
 # 3. Related Processes
@@ -10,16 +13,16 @@ This document covers setting/maintaining project fields, labels, and PR<->Issue 
 
 # 4. Process/Main Body
 ## Project Fields
-Not all fields must be filled out for an issue. the CCCL Project has the following fields:
+GitHub Projects allow you to define custom fields for issues/PRs in the project. Not all fields must be filled out for an issue. the CCCL Project has the following fields:
 
-- Status
+- [Status](https://github.com/orgs/NVIDIA/projects/6/settings/fields/Status)
    - `To Do`, `In Progress` etc.
-- Type
+- [Type](https://github.com/orgs/NVIDIA/projects/6/settings/fields/11764718)
    - `Bug`, `Feature`, `Docs`
    - TODO: Jake I think we should include `Theme` and `Epic` here
-- Priority
+- [Priority](https://github.com/orgs/NVIDIA/projects/6/settings/fields/11874787)
    - `0` > `1` > `2`
-- Roadmap
+- [Roadmap](https://github.com/orgs/NVIDIA/projects/6/settings/fields/12530034)
    - Which release?
 - [CONDITIONAL] Start Date
    - `Epic` and `Theme` issues should have this filled out
