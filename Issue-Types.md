@@ -158,6 +158,22 @@ Epic issues must:
 - Define how it progresses its parent theme, if applicable
    - Not all epics must have Themes
 
+#### Epic Issue Template 
+````
+# Summary
+<!-- A few sentences that provide a high-level summary of "what" and "why" -->
+
+# Intended Outcome
+<!-- What is the desired result, regardless of how it is accomplished? -->
+
+ ```[tasklist]
+# Tasks
+- [ ] 
+ ```
+# Related Info
+<!-- Any additional background information, especially links to prior issues/PRs -->
+````
+
 ### Stories and Tasks
 For our purposes, there is very little difference between stories and tasks - they define specific functionality, and we use that to build a PR that answers the issue. 
 
