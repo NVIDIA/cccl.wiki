@@ -2,10 +2,9 @@
 Issues, and PRs go through many changes throughout their lifespan - we need a set of guidelines to make sure they are filled out correctly, and maintained appropriately throughout their lifespan.
 
 # 2. Scope
-**Intended Audience:** Developers, Project Leads
-
-
 This document covers setting/maintaining project fields, labels, and PR<->Issue Linkages.
+
+**Intended Audience:** Developers | Project Leads
 
 # 3. Related Processes
 - [Issue Types](https://github.com/NVIDIA/cccl/wiki/Issue-Types)
