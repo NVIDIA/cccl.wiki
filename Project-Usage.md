@@ -4,6 +4,8 @@ This document serves as the template for all other processes, while the content 
 # 2. Scope
 This document covers how to use a project, written for multiple perspectives. It does not cover how to configure a project.
 
+**Intended audience:** Developers | Project Leads | Community
+
 # 3. Related Processes
 - [Issue Types](https://github.com/NVIDIA/cccl/wiki/Issue-Types)
 - [Issue and PR Hygiene](https://github.com/NVIDIA/cccl/wiki/Issue-and-PR-Hygiene)
