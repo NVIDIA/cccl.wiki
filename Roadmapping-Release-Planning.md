@@ -2,12 +2,12 @@
 There's too much work to get done in any given release, year, whatever timeframe you to define. We need ways to understand our work, contextualize it in the scheme of the library's, users', developers', and NVIDIAs' needs, and then prioritize the work to be done.
 
 # 2. Scope
-
-**Intended Audience:** Project Leads, Developers
-
 This document describes how roadmapping (release planning) and prioritization should be done. This is a higher level document, see the Triage Process for specifics on adding a new issue to an existing and planned release.
 
 By the end of this document, the reader should understand how to plan a release in the GitHub Project. This process can also be followed on a smaller scale, like in sprint planning, for example.
+
+**Intended Audience:** Project Leads, Developers
+
 
 # 3. Related Processes
 - [Triage Process](https://github.com/NVIDIA/cccl/wiki/Triage)
