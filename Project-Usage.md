@@ -12,6 +12,17 @@ This document covers how to use a project, written for multiple perspectives. It
 
 # 4. Process/Main Body
 ## I am an engineer and I want to…
+### Understand priority within the project
+Priority is reflected in two ways:
+1. Within a release
+   - Items are sorted in top-down priority in the roadmap view
+   - This is a living priority and may change - we are not codifying a value as they tend to go stale quickly and if an item shifts release it needs to be reassessed regardless
+2. Outside of a release
+   - The `roadmap` value of an item shows its estimated priority
+   - Current release > next numbered releases > `Priority Backlog` > `Backlog`
+   - We do not sort the items within a future release for priority, too much can change and it's low value compared to other efforts the team can be doing
+
+
 ### Update project data directly from the issue
 Issues and PRs that are in a project can edit every field in the project directly from the issue page:
 1. Navigate to your issue
