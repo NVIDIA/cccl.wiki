@@ -3,6 +3,8 @@ New issues are filed daily, we need to quickly respond to them and identify the 
 # 2. Scope
 This document covers how to handle new issues through our issue triage process. It covers issues filed both within GitHub and external issues.
 
+**Intended audience:** Developers
+
 # 3. Related Processes
 - [Project Usage](https://github.com/NVIDIA/cccl/wiki/Project-Usage)
 - [Issue Types](https://github.com/NVIDIA/cccl/wiki/Issue-Types)
