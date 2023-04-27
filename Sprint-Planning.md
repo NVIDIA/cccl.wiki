@@ -4,6 +4,8 @@ Sprint planning is where we commit to the items we intend to work on during the 
 # 2. Scope
 This document covers how we perform sprint planning, it makes the assumption that the release planning has already been done and all issues in the release are scoped and final.
 
+**Intended audience:** Project leads | Developers
+
 # 3. Related Processes
 - Release Planning
 - Scrum Process
