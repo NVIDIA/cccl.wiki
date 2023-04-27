@@ -8,6 +8,8 @@ While GitHub only has 1 issue type, we apply our own layers on top of the base i
 # 2. Scope
 This document covers the functional issue types, as well as the hierarchy we are imposing ontop of GitHub issues.
 
+**Intended Audience:** Project leads | Developers
+
 # 3. Related Processes
 - [Project Usage](https://github.com/NVIDIA/cccl/wiki/Project-Usage)
 - [Triage](https://github.com/NVIDIA/cccl/wiki/Triage)
@@ -147,6 +149,11 @@ Theme issues must:
 - Provide readers a strong understanding of "why?"
 - Describe the goal of the theme
 - Define success criteria
+
+#### Releases as Themes
+It can be beneficial to track all Epics/Story-level issues within a release through a theme. This provides two primary benefits
+1. People who are uncomfortable with the project views may prefer to see everything listed within a single issue
+2. This provides the ability to create a grouped timeline/roadmap view in the project for each release, showing development over time
 
 ### Epics
 Large features or functionality - epics are defined in terms of goals and requirements, and represent a significant investment of time and effort. Epics help to organize and prioritize development work, and can be used to track progress and report on overall project status.
