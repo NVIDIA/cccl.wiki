@@ -17,8 +17,7 @@ GitHub Projects allow you to define custom fields for issues/PRs in the project.
 - [Status](https://github.com/orgs/NVIDIA/projects/6/settings/fields/Status)
    - `To Do`, `In Progress` etc.
 - [Type](https://github.com/orgs/NVIDIA/projects/6/settings/fields/11764718)
-   - `Bug`, `Feature`, `Docs`
-   - TODO: Jake I think we should include `Theme` and `Epic` here
+   - `Bug`, `Feature`, `Docs`, `Epic`, `Theme`
 - [Priority](https://github.com/orgs/NVIDIA/projects/6/settings/fields/11874787)
    - `0` > `1` > `2`
 - [Roadmap](https://github.com/orgs/NVIDIA/projects/6/settings/fields/12530034)
