@@ -25,6 +25,7 @@ For most contributors, the key pieces are:
 - [Sprint process](https://github.com/NVIDIA/cccl/wiki/Sprint-Planning)
 - [Project usage](https://github.com/NVIDIA/cccl/wiki/Project-Usage)
 - [Issue/PR hygiene](https://github.com/NVIDIA/cccl/wiki/Issue-and-PR-Hygiene)
+- [Internal CTK Integration Process](https://github.com/NVIDIA/cccl/wiki/Internal-CTK-Integration-Process)
 
 These will guide you in triaging issues, defining your goals for the sprint, maintaining the project to reflect your work, and keeping issues and PRs up to CCCL's standards.
 
