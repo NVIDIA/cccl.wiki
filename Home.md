@@ -1,7 +1,7 @@
 Welcome to the wiki for CCCL! This page aims to provide a high-level view of the project and development process of our library. Our goal is to ensure efficient collaboration, clear communication, and a well-organized development process to deliver a high-quality library for the community.
 
 # Our Philosophy: Open Development
-Openness is the foundation of CCCL. We prioritize transparency and inclusivity in all aspects of the project, including planning, design, issue tracking, and code review. Learn more about our approach: [Our Commitment to Open Development](https://github.com/NVIDIA/cccl/wiki/Our-Commitment-to-Open-Development).
+Openness is the foundation of CCCL. We prioritize transparency and inclusivity in all aspects of the project, including planning, design, issue tracking, and code review. Learn more about our approach: [Our Commitment to Open Development](https://github.com/NVIDIA/cccl/wiki/Principles-for-Open-Development).
 
 # Getting Started
 This wiki has many pages, but we can break them apart into 2 main groups:
