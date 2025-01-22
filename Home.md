@@ -1,11 +1,12 @@
-Welcome to the wiki for CCCL! This page aims to provide a high-level view of the project and program management aspects of our library. Our goal is to ensure efficient collaboration, clear communication, and a well-organized development process to deliver a high-quality library for the community.
+Welcome to the wiki for CCCL! This page aims to provide a high-level view of the project and development process of our library. Our goal is to ensure efficient collaboration, clear communication, and a well-organized development process to deliver a high-quality library for the community.
 
-Our team of dedicated contributors work together to design, develop, test, and maintain the library while engaging with the community to gather feedback, address issues, and continuously improve the library's features and performance.
+# Our Philosophy: Open Development
+Openness is the foundation of CCCL. We prioritize transparency and inclusivity in all aspects of the project, including planning, design, issue tracking, and code review. Learn more about our approach: [Our Commitment to Open Development](https://github.com/NVIDIA/cccl/wiki/Our-Commitment-to-Open-Development).
 
 # Getting Started
 This wiki has many pages, but we can break them apart into 2 main groups:
 1. Strategic Processes
-3. Execution Processes
+2. Execution Processes
 
 ## Strategic Processes
 These processes exist to help the team:
