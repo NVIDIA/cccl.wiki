@@ -106,7 +106,7 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `cub::WARP_BALLOT`: Use `__ballot_sync()` instead
 * `cub::WARP_SYNC`: Use `__syncwarp()` instead
 * `cub::WarpId()`: Use `cuda::ptx::get_sreg_warpid()` instead
-* `thrust::*::[first_argument_type|second_argument_type|result_type]`: For all function object types: `thrust::[plus|minus|multiplies|divides|modulus|negate|square|equal_to|not_equal_to|greater|less|greater_equal|less_equal|logical_and|logical_or|logical_not|bit_and|bit_or|bit_xor|identity|maximum|minimum|project1st|project2nd]`. No replacement.
+* `thrust::*::[first_argument_type|second_argument_type|result_type]`: The nested aliases have been removed for all function object types: `thrust::[plus|minus|multiplies|divides|modulus|negate|square|equal_to|not_equal_to|greater|less|greater_equal|less_equal|logical_and|logical_or|logical_not|bit_and|bit_or|bit_xor|identity|maximum|minimum|project1st|project2nd]`. No replacement.
 * `thrust::[unary|binary]_function`: No replacement. If you inherit from one of these types, just remove those base classes.
 * `thrust::[unary|binary]_traits`: No replacement.
 * `thrust::async::*`: No replacement for now. We are working on a C++26 senders implementation. For make a thrust algorithm skip syncing, use `thrust::cuda::par_nosync` as execution policy.
