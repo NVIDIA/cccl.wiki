@@ -7,8 +7,6 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `THRUST_STATIC_ASSERT(expr)`: Use `static_assert(expr)` instead
 * `THRUST_HOST_BACKEND`: Use `THRUST_HOST_SYSTEM` instead
 * `THRUST_TUNING_ARCH`: No direct replacement. Use compiler-specific `__CUDA_ARCH__` (nvcc) or  `__NVCOMPILER_CUDA_ARCH__` (nvc++) instead
-
-
 * `CUB_MAX(a, b)`: Use the `cuda::std::max(a, b)` function instead
 * `CUB_MIN(a, b)`: Use the `cuda::std::min(a, b)` function instead
 * `CUB_QUOTIENT_FLOOR(a, b)`: Use plain integer division `a / b` instead
@@ -43,7 +41,8 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `cub::LaneMaskLe()`: Use `cuda::ptx::get_sreg_lanemask_le()` instead
 * `cub::LaneMaskGt()`: Use `cuda::ptx::get_sreg_lanemask_gt()` instead
 * `cub::LaneMaskGe()`: Use `cuda::ptx::get_sreg_lanemask_ge()` instead
-
+* `cub::RegBoundScaling`: No replacement
+* `cub::MemBoundScaling`: No replacement
 
 
 
