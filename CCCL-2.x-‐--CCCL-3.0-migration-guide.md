@@ -156,6 +156,7 @@ TODO: grep for more
 # API breaks
 
 * `cub::Block*`: All trailing `int LEGACY_PTX_ARCH` template parameters have been removed
+* `cub::CachingAllocator`: The constructor taking a trailing `bool debug` parameter has been removed
 * `cub::Device*`: All overloads with a trailing `bool debug_synchronous` parameter have been removed
 * `cub::Dispatch*`: All Boolean template parameters have been replaced by enumerations to increase readability
 * `cub::Dispatch*`: All policy hub template parameters have been moved to the back of the template parameters list
