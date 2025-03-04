@@ -148,7 +148,7 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `thrust::iterator_reference[_t]<T>`: Use `cuda::std::it_reference_t<T>` instead
 * `thrust::iterator_traits<T>`: Use `cuda::std::iterator_traits<T>` instead
 * `thrust::iterator_value[_t]<T>`: Use `cuda::std::it_value_t<T>` instead
-* `THRUST_UNUSED_VAR`: Use `[[maybe_unused]]` instead
+* `THRUST_UNUSED_VAR`: No replacement
 
 TODO: grep for more
 
@@ -168,6 +168,7 @@ TODO: grep for more
 * `thrust::tuple`: Is now an alias to `cuda::std::tuple` and no longer a distinct type
 * `thrust::universal_host_pinned_memory_resource`: The alias has changed to a different memory resource, potentially changing pointer types derived from an allocator/container using this memory resource.
 * The following Thrust function object types have been made aliases to the equally-named types in `cuda::std::`: `thrust::[plus|minus|multiplies|divides|modulus|negate|equal_to|not_equal_to|greater|less|greater_equal|less_equal|logical_and|logical_or|logical_not|bit_and|bit_or|bit_xor|identity|maximum|minimum]`. No replacement.
+* `CUB_DEFINE_DETECT_NESTED_TYPE`: The generated detector trait no longer provides a `::VALUE` member. Use `::value` instead.
 
 
 ## Iterator traits
