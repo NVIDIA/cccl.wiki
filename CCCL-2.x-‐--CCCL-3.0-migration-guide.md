@@ -62,6 +62,7 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `cub::CTA_SYNC_AND`: Use `__syncthreads_and()` instead
 * `cub::CTA_SYNC_OR`: Use `__syncthreads_or()` instead
 * `cub::CTA_SYNC`: Use `__syncthreads()` instead
+* `cub::Device*Policy`: Those policy hubs are considered implementation details. No public exposure is provided.
 * `cub::DeviceSpmv`: Use [cuSPARSE](https://docs.nvidia.com/cuda/cusparse/) instead
 * `cub::Difference`: Use `cuda::std::minus` instead
 * `cub::DivideAndRoundUp`: Use `cuda::round_up` instead
@@ -75,6 +76,7 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `cub::IADD3`: No replacement
 * `cub::Inequality`: Use `cuda::std::not_equal_to` instead
 * `cub::Int2Type`: Use `cuda::std::integral_constant` instead
+* `cub::IterateThreadLoad`: No replacement
 * `cub::IterateThreadStore`: No replacement
 * `cub::KernelConfig`: No replacement
 * `cub::LaneId()`: Use `cuda::ptx::get_sreg_laneid()` instead
