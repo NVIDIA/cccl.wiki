@@ -148,7 +148,7 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `thrust::iterator_reference[_t]<T>`: Use `cuda::std::it_reference_t<T>` instead
 * `thrust::iterator_traits<T>`: Use `cuda::std::iterator_traits<T>` instead
 * `thrust::iterator_value[_t]<T>`: Use `cuda::std::it_value_t<T>` instead
-* `THRUST_UNUSED_VAR`: No replacement
+* `THRUST_UNUSED_VAR`: Use `[[maybe_unused]]` instead
 
 TODO: grep for more
 
