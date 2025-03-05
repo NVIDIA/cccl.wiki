@@ -145,7 +145,7 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `cub::Traits<T>::Min()`: Use `cuda::std::numeric_limits<T>::min()` instead
 * `thrust::iterator_difference[_t]<T>`: Use `cuda::std::iterator_traits<T>::difference_type` or `cuda::std::iter_difference_t<T>` instead
 * `thrust::iterator_pointer[_t]<T>`: Use `cuda::std::iterator_traits<T>::pointer` instead
-* `thrust::iterator_reference[_t]<T>`: Use `cuda::std::iterator_traits<T>::reference` `cuda::std::iter_reference_t<T>` instead
+* `thrust::iterator_reference[_t]<T>`: Use `cuda::std::iterator_traits<T>::reference` or `cuda::std::iter_reference_t<T>` instead
 * `thrust::iterator_traits<T>`: Use `cuda::std::iterator_traits<T>` instead
 * `thrust::iterator_value[_t]<T>`: Use `cuda::std::iterator_traits<T>::value_type` or `cuda::std::iter_value_t<T>` instead
 * `THRUST_UNUSED_VAR`: No replacement
