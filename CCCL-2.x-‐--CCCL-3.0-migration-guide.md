@@ -40,7 +40,6 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `THRUST_RETOF1`: No replacement
 * `THRUST_RETOF2`: No replacement
 * `THRUST_RETOF`: No replacement
-* `THRUST_STATIC_ASSERT(expr)`: Use `static_assert(expr)` instead
 * `THRUST_TUNING_ARCH`: No direct replacement. Use compiler-specific `__CUDA_ARCH__` (nvcc) or  `__NVCOMPILER_CUDA_ARCH__` (nvc++) instead
 
 
@@ -144,6 +143,7 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 
 * `cub::Traits<T>::Max()`: Use `cuda::std::numeric_limits<T>::max()` instead
 * `cub::Traits<T>::Min()`: Use `cuda::std::numeric_limits<T>::min()` instead
+* `cub::MergePathSearch`: No replacement
 * `thrust::iterator_difference[_t]<T>`: Use `cuda::std::iterator_traits<T>::difference_type` or `cuda::std::iter_difference_t<T>` instead
 * `thrust::iterator_pointer[_t]<T>`: Use `cuda::std::iterator_traits<T>::pointer` instead
 * `thrust::iterator_reference[_t]<T>`: Use `cuda::std::iterator_traits<T>::reference` or `cuda::std::iter_reference_t<T>` instead
@@ -153,6 +153,7 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `THRUST_UNKNOWN`: No replacement
 * `THRUST_UNUSED_VAR`: No replacement
 * `THRUST_PREVENT_MACRO_SUBSTITUTION`: No replacement
+* `THRUST_STATIC_ASSERT(expr)`: Use `static_assert(expr)` instead
 * `THRUST_TRUE`: No replacement
 
 
