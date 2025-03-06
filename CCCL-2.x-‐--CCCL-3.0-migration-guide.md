@@ -55,7 +55,8 @@ See also the [list of all deprecated APIs in CCCL 2.8](#3700) and the [list of b
 * `cub::BaseTraits::CATEGORY`: Use the facilities from `<cuda/std/type_traits>` instead
 * `cub::BaseTraits::NULL_TYPE`: No replacement
 * `cub::BaseTraits::PRIMITIVE`: Use the facilities from `<cuda/std/type_traits>` instead
-* `cub::BFI`: No replacement
+* `cub::BFE`: Use `cuda::bitfield_extract` instead
+* `cub::BFI`: Use `cuda::bitfield_insert` instead
 * `cub::BinaryOpHasIdxParam::HAS_PARAM`: Use `cub::BinaryOpHasIdxParam::value` instead
 * `cub::ConstantInputIterator`: Use `thrust::constant_iterator` instead
 * `cub::CountingInputIterator`: Use `thrust::counting_iterator` instead
