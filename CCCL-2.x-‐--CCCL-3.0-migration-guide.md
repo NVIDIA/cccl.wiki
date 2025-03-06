@@ -223,6 +223,7 @@ struct CUB_NS_QUALIFIER::NumericTraits<my_half> : BaseTraits<FLOATING_POINT, tru
 * `cub::DeviceReduce::[Arg][Max|Min]`: Will now use `cuda::std::numeric_limits<T>::[max|min]()` instead of `cub::Traits` to determine the initial value
 * `cuda::std::mdspan`: The implementation was entirely rewritten and you may experience subtle behavioral changes
 * `thrust::transform_iterator`: The logic to determine the reference type has been reworked, especially wrt. to functions that return references to their own arguments (e.g., `thrust::identity`).
+* `thrust::transform_iterator::difference_type`: The logic to select the difference type has been reworked. It's now either `int` or `ptrdiff`. 
 
 
 # ABI breaks
