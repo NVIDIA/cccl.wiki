@@ -1,5 +1,3 @@
-# CCCL C++ Coding Guidelines
-
 ## General
 
 1. Always use entities from `cuda::std::` over `std::`. They work in host and device code and help testing our implementation.
