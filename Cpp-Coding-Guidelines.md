@@ -21,7 +21,7 @@ libcu++
 CCCL uses a mix of different licenses for historical reasons.
 
 1. Any net new file should be licsensed under Apache-2.0 WITH LLVM-exception.
-1. For files with license headers, strongly prefer a 2-line SPDXheader like:
+1. For files with license headers, strongly prefer a 2-line SPDX header like:
 
 ```
 // SPDX-FileCopyrightText: Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
