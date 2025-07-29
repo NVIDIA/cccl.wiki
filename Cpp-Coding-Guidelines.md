@@ -7,6 +7,7 @@
 1. Macros for function attributes, like `_CCCL_HOST_DEVICE`, should be ordered before declaration specifiers like `constexpr` or `static`
 1. Don't include libcu++ detail headers (starting with `__`) in downstream projects (like CUB, Thrust, etc.). Always prefer the public headers.
 
+
 libcu++
 -------
 
@@ -14,3 +15,15 @@ libcu++
 1. Always fully qualify function calls, even to functions in the same namespace.
 1. Defaulted constructors should be marked with `_CCCL_HIDE_FROM_ABI`
 1. libcu++ headers like `<cuda/foo>` are strict supersets of `<cuda/std/foo>` and thus always include the corresponding `<cuda/std/...>` header.
+
+## Licensing
+
+CCCL uses a mix of different licenses for historical reasons.
+
+1. Any net new file should be licsensed under Apache-2.0 WITH LLVM-exception.
+1. For files with license headers, strongly prefer a 2-line SPDXheader like:
+
+```
+// SPDX-FileCopyrightText: Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+```
