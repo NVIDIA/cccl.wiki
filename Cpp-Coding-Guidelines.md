@@ -38,7 +38,7 @@ TBD
 ### Tests and Examples
 
 1.  **Namespace Qualification**: Do not use the global namespace qualification (`::cuda::xyz` or `::cuda::std::xyz`). Instead, use `cuda::xyz` and `cuda::std::xyz`.
-1.  **Internal Macros**: Do not use internal macros like `_CCCL_HOST_DEVICE`, unless the tests are supposed to target non-CUDA backends. 
+1.  **Internal Macros**: Do not use internal macros like `_CCCL_HOST_DEVICE`, unless the internal macros are strictly required for the tests to work. For instance, `_CCCL_HOST_DEVICE` may be required for tests targeting non-CUDA backends. 
 
 
 libcu++
