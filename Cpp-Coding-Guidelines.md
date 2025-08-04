@@ -9,7 +9,7 @@
 
 ## CUB
 
-### CUB Implementation Code
+### Implementation Code
 
 <!--
 1.  **Namespace Qualification**: Consistently use the global namespace qualifier (`::` prefix) for both `::cuda` and `::cuda::std`.
@@ -18,7 +18,7 @@
 
 TBD
 
-### CUB Tests and Examples
+### Tests and Examples
 
 1.  **Namespace Qualification**: Do not use the global namespace qualification (`::cuda::xyz` or `::cuda::std::xyz`). Instead, use `cuda::xyz` and `cuda::std::xyz`.
 1.  **Internal Macros**: Do not use internal macros like `_CCCL_HOST_DEVICE`.
