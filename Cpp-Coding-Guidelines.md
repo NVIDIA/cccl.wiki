@@ -24,6 +24,23 @@ TBD
 1.  **Internal Macros**: Do not use internal macros like `_CCCL_HOST_DEVICE`.
 
 
+## Thrust
+
+### Implementation Code
+
+<!--
+1.  **Namespace Qualification**: Consistently use the global namespace qualifier (`::` prefix) for both `::cuda` and `::cuda::std`.
+1.  **Macro Usage**: Do not use the `_CUDA_VSTD` macro.
+-->
+
+TBD
+
+### Tests and Examples
+
+1.  **Namespace Qualification**: Do not use the global namespace qualification (`::cuda::xyz` or `::cuda::std::xyz`). Instead, use `cuda::xyz` and `cuda::std::xyz`.
+1.  **Internal Macros**: Do not use internal macros like `_CCCL_HOST_DEVICE`, unless the tests are supposed to target non-CUDA backends. 
+
+
 libcu++
 -------
 
