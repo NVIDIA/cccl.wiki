@@ -7,6 +7,22 @@
 1. Macros for function attributes, like `_CCCL_HOST_DEVICE`, should be ordered before declaration specifiers like `constexpr` or `static`
 1. Don't include libcu++ detail headers (starting with `__`) in downstream projects (like CUB, Thrust, etc.). Always prefer the public headers.
 
+## CUB
+
+### CUB Implementation Code
+
+<!--
+1.  **Namespace Qualification**: Consistently use the global namespace qualifier (`::` prefix) for both `::cuda` and `::cuda::std`.
+1.  **Macro Usage**: Do not use the `_CUDA_VSTD` macro.
+-->
+
+TBD
+
+### CUB Tests and Examples
+
+1.  **Namespace Qualification**: Do not use the global namespace qualification (`::cuda::xyz` or `::cuda::std::xyz`). Instead, use `cuda::xyz` and `cuda::std::xyz`.
+1.  **Internal Macros**: Do not use internal macros like `_CCCL_HOST_DEVICE`.
+
 
 libcu++
 -------
