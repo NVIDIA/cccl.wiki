@@ -1,7 +1,7 @@
 ## General
 
 1. Always use entities from `cuda::std::` over `std::`. They work in host and device code, work with NVRTC, and help testing our implementation.
-1. Use [CCCL internal macros](https://nvidia.github.io/cccl/cccl/development/macro.html) over compiler/vendor-specific keywords in implementation headers. E.g., use `_CCCL_HOST_DEVICE ` instead of `__host__ __device_`, or `_CCCL_FORCEINLINE` over `__forceinline`. Examples and documentation must not use these macros and should support vendor attributes and keywords instead.
+1. Use [CCCL internal macros](https://nvidia.github.io/cccl/cccl/development/macro.html) over compiler/vendor-specific keywords in implementation headers. E.g., use `_CCCL_HOST_DEVICE ` instead of `__host__ __device_`, or `_CCCL_FORCEINLINE` over `__forceinline`. Examples, tests and documentation must not use these macros and should support vendor attributes and keywords instead.
 1. Fully qualify any reference to a libcu++ entity in any C++ library header with `::cuda::std::`. This avoids ambiguities when users define namespaces called `cuda` themselves. Use just `cuda::std` in examples, tests and documentation. 
 1. Doxygen comments should start with `//!`
 1. Macros for function attributes, like `_CCCL_HOST_DEVICE`, should be ordered before declaration specifiers like `constexpr` or `static`
