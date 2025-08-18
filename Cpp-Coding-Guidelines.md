@@ -44,8 +44,7 @@ TBD
 libcu++
 -------
 
-1. Always use the corresponding namespace macro to refer to a libcu++ entity over qualifying with a libcu++ namespace. E.g., use `_CUDA_VSTD::enable_if` over `cuda::std::enable_if`.
-1. Always fully qualify function calls, even to functions in the same namespace.
+1. Always fully qualify function calls, even to functions in the same namespace. This avoids ADL.
 1. Defaulted constructors should be marked with `_CCCL_HIDE_FROM_ABI`
 1. libcu++ headers like `<cuda/foo>` are strict supersets of `<cuda/std/foo>` and thus always include the corresponding `<cuda/std/...>` header.
 
