@@ -4,6 +4,7 @@
 1. Use [CCCL internal macros](https://nvidia.github.io/cccl/cccl/development/macro.html) over compiler/vendor-specific keywords in implementation headers. E.g., use `_CCCL_HOST_DEVICE ` instead of `__host__ __device_`, or `_CCCL_FORCEINLINE` over `__forceinline`. Examples and documentation must not use these macros and should support vendor attributes and keywords instead. Tests should only use macros if they are strictly required for the test to work. For instance, `_CCCL_HOST_DEVICE` may be required for tests targeting non-CUDA backends. 
 1. Fully qualify any reference to a libcu++ entity in any C++ library header with `::cuda::std::`, `::cuda::`, etc. This avoids ambiguities when users define namespaces called `cuda` themselves. Use just `cuda::std` in examples, tests and documentation. 
 1. Doxygen comments should start with `//!`
+1. We prefer the use of `@c` when referring to code entities and `@brief` and so on for doxygen commands
 1. Macros for function attributes, like `_CCCL_HOST_DEVICE`, should be ordered before declaration specifiers like `constexpr` or `static`
 1. Don't include libcu++ detail headers (starting with `__`) in downstream projects (like CUB, Thrust, etc.). Always prefer the public headers.
 
