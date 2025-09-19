@@ -4,9 +4,9 @@
 1. Use [CCCL internal macros](https://nvidia.github.io/cccl/cccl/development/macro.html) over compiler/vendor-specific keywords in implementation headers. E.g., use `_CCCL_HOST_DEVICE ` instead of `__host__ __device_`, or `_CCCL_FORCEINLINE` over `__forceinline`. Examples and documentation must not use these macros and should support vendor attributes and keywords instead. Tests should only use macros if they are strictly required for the test to work. For instance, `_CCCL_HOST_DEVICE` may be required for tests targeting non-CUDA backends. 
 1. Fully qualify any reference to a libcu++ entity in any C++ library header with `::cuda::std::`, `::cuda::`, etc. This avoids ambiguities when users define namespaces called `cuda` themselves. Use just `cuda::std` in examples, tests and documentation. 
 1. Doxygen comments should start with `//!`
-1. We prefer the use of `@c` when referring to code entities and `@brief` and so on for doxygen commands
+1. In documentation comments, we prefer the use of `@c` when referring to code entities and `@brief` and so on for doxygen commands
 1. Macros for function attributes, like `_CCCL_HOST_DEVICE`, should be ordered before declaration specifiers like `constexpr` or `static`
-1. Don't include libcu++ detail headers (starting with `__`) in downstream projects (like CUB, Thrust, etc.). Always prefer the public headers.
+1. ~~Don't include libcu++ detail headers (starting with `__`) in downstream projects (like CUB, Thrust, etc.). Always prefer the public headers.~~ (we are revising this to reduce compile time)
 
 
 libcu++
@@ -15,6 +15,13 @@ libcu++
 1. Always fully qualify function calls, even to functions in the same namespace. This avoids ADL.
 1. Defaulted constructors should be marked with `_CCCL_HIDE_FROM_ABI`
 1. libcu++ headers like `<cuda/foo>` are strict supersets of `<cuda/std/foo>` and thus always include the corresponding `<cuda/std/...>` header.
+
+
+CUB and Thrust
+--------------
+
+1. All user-defined names for entities should use `snake_case`, except for template parameters, which use `PascalCase`, and macros, which use `ALL_CAPS`.
+
 
 ## Licensing
 
