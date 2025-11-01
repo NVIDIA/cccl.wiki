@@ -24,6 +24,12 @@ CUB and Thrust
 1. All user-defined names for entities should use `snake_case`, except for template parameters, which use `PascalCase`, and macros, which use `ALL_CAPS`.
 
 
+CUB
+---
+
+1. Unit tests must use `c2h::[host|device]_vector` as containers over Thrust vectors, since they handle OOM conditions gracefully on some testing systems.
+
+
 ## Licensing
 
 CCCL uses a mix of different licenses for historical reasons.
