@@ -6,7 +6,7 @@
 1. Doxygen comments should start with `//!`
 1. In documentation comments, we prefer the use of `@c` when referring to code entities and `@brief` and so on for doxygen commands
 1. Macros for function attributes, like `_CCCL_HOST_DEVICE`, should be ordered before declaration specifiers like `constexpr` or `static`
-1. ~~Don't include libcu++ detail headers (starting with `__`) in downstream projects (like CUB, Thrust, etc.). Always prefer the public headers.~~ (we are revising this to reduce compile time)
+1. Include libcu++ detail headers (starting with `__`) also in downstream projects (like CUB, Thrust, etc.) to reduce compile time. In tests and examples, always prefer the public headers.
 1. Comments should express what the code cannot say. They complement code. Before writing an explanatory comment, consider whether refactoring the code could allow the code to express the same. This avoids code and comments getting out of sync.
 
 
