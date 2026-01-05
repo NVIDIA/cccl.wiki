@@ -38,6 +38,6 @@ CCCL uses a mix of different licenses for historical reasons.
 1. For files with license headers, strongly prefer a 2-line SPDX header like:
 
 ```
-// SPDX-FileCopyrightText: Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+// SPDX-FileCopyrightText: Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 // SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
 ```
