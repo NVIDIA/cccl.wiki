@@ -34,7 +34,7 @@ CUB
 
 CCCL uses a mix of different licenses for historical reasons.
 
-1. Any net new file should be licsensed under Apache-2.0 WITH LLVM-exception.
+1. Any net new file should be licensed under Apache-2.0 WITH LLVM-exception.
 1. For files with license headers, strongly prefer a 2-line SPDX header like:
 
 ```
