@@ -23,6 +23,7 @@ CUB and Thrust
 --------------
 
 1. All user-defined names for entities should use `snake_case`, except for template parameters, which use `PascalCase`, and macros, which use `ALL_CAPS`.
+1. Entities in the public API may continue to use `PascalCase`.
 
 
 CUB
