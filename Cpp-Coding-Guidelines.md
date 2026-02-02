@@ -30,6 +30,13 @@ CUB
 ---
 
 1. Unit tests must use `c2h::[host|device]_vector` as containers over Thrust vectors, since they handle OOM conditions gracefully on some testing systems.
+1. Header files use `.cuh` as file extension
+
+
+Thrust
+------
+
+1. Header files use `.h` as file extension
 
 
 ## Licensing
