@@ -9,7 +9,7 @@
 1. Macros for function attributes, like `_CCCL_HOST_DEVICE`, should be ordered before declaration specifiers like `constexpr` or `static`
 1. Include libcu++ detail headers (starting with `__`) also in downstream projects (like CUB, Thrust, etc.) to reduce compile time. In tests and examples, always prefer the public headers.
 1. Comments should express what the code cannot say. They complement code. Before writing an explanatory comment, consider whether refactoring the code could allow the code to express the same. This avoids code and comments getting out of sync.
-1. Do mark kernels with `__global__` but with `_CCCL_KERNEL_ATTRIBUTES`
+1. Do not mark kernels with `__global__` but with `_CCCL_KERNEL_ATTRIBUTES`
 
 
 libcu++
